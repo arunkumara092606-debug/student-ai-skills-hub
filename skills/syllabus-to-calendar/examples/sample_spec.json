@@ -1,0 +1,65 @@
+{
+  "school": "Saddleback College",
+  "term": "Fall 2026",
+  "timezone": "America/Los_Angeles",
+  "events": [
+    {
+      "type": "class",
+      "title": "ACCT 1A - Lecture",
+      "start": "2026-08-23T18:00:00",
+      "end": "2026-08-23T20:50:00",
+      "rrule": "FREQ=WEEKLY;BYDAY=MW;UNTIL=20261212T020000Z",
+      "exdates": ["2026-09-07", "2026-11-11", "2026-11-26", "2026-11-27"],
+      "location": "BGS 203",
+      "description": "Financial Accounting I — M/W lecture",
+      "source": "ACCT 1A class schedule (WebReg)"
+    },
+    {
+      "type": "class",
+      "title": "ENG 271 - Lecture",
+      "start": "2026-08-25T14:00:00",
+      "end": "2026-08-25T15:15:00",
+      "rrule": "FREQ=WEEKLY;BYDAY=TR;UNTIL=20261212T020000Z",
+      "exdates": ["2026-11-26", "2026-11-27"],
+      "location": "LRC 101",
+      "description": "Critical Writing — T/R lecture",
+      "source": "ENG 271 class schedule (WebReg)"
+    },
+    {
+      "type": "exam",
+      "title": "ACCT 1A Exam 2",
+      "start": "2026-11-03",
+      "reminders": [
+        { "minutes": 4320 },
+        { "minutes": 1440 },
+        { "minutes": 120 }
+      ],
+      "description": "Ch. 5-7 — bring notecard",
+      "source": "ACCT 1A Syllabus p.4"
+    },
+    {
+      "type": "due",
+      "title": "ENG 271 Reading Journal 7",
+      "start": "2026-11-26",
+      "reminders": [
+        { "minutes": 4320 },
+        { "minutes": 1440 }
+      ],
+      "description": "Submit via Canvas before midnight",
+      "source": "ENG 271 Syllabus p.3 (NOTE: 11/26 is Thanksgiving break — confirm due date)",
+      "flagged": "Ambiguous: 11/26 falls in Thanksgiving recess; verify with instructor."
+    },
+    {
+      "type": "project",
+      "title": "BUS 107 Team Project Submit",
+      "start": "2026-12-04T23:59:00",
+      "reminders": [
+        { "minutes": 4320 },
+        { "minutes": 1440 },
+        { "minutes": 120 }
+      ],
+      "description": "In-person course final deliverable",
+      "source": "BUS 107 Syllabus p.5"
+    }
+  ]
+}
